@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="72" viewBox="0 0 560 72" role="img" aria-label="See the complete list of interview guides on Linkjob.ai">
+  <title>See the complete list of interview guides on Linkjob.ai</title>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0EA5A4"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="557" height="69" rx="14" fill="url(#bg2)" stroke="#134E4A" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g transform="translate(24 18)">
+    <path d="M2 4 C8 1 14 1 19 4 L19 34 C14 31 8 31 2 34 Z" fill="#FFFFFF" fill-opacity="0.2" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M36 4 C30 1 24 1 19 4 L19 34 C24 31 30 31 36 34 Z" fill="#FFFFFF" fill-opacity="0.2" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M7 11 H14 M7 17 H14 M24 11 H31 M24 17 H31" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Complete List of Interview Guides on Linkjob.ai</text>
+  <text x="78" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E6FFFB">Company-by-company questions, round breakdowns &amp; real-time AI help</text>
+  <g transform="translate(528 36)" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-9 0 H8"/>
+    <path d="M2 -6 L8 0 L2 6"/>
+  </g>
+</svg>
