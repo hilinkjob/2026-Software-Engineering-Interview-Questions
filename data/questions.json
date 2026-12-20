@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -176,6 +176,32 @@
       "source_url": "https://www.interviewquery.com/guides/bloomberg-lp-software-engineer/experiences/40376",
       "source_title": "Bloomberg Software Engineer interview experience (December 2026) - Interview Query",
       "date_added": "Dec 19"
+    },
+    {
+      "id": "swe-14",
+      "role": "swe",
+      "company": "Microsoft",
+      "track": "Software Engineer",
+      "round": "System Design",
+      "question": "Design a system that uses sampled production requests to detect behavioral differences in a candidate build before it receives live traffic: sample real production requests, replay the same requests against the old version and the new version, compare the responses and execution results on both sides, and flag behavior changes or potential bugs before the new version goes live.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/microsoft-system-design-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-rate-limiter-lru-cache-and-a-traffic-replay-design",
+      "source_title": "Microsoft Software Engineer Interview Experience: Rate Limiter, LRU Cache and a Traffic Replay Design | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "swe-15",
+      "role": "swe",
+      "company": "Meta",
+      "track": "Backend Engineer",
+      "round": "Coding",
+      "question": "Broken parts detection: given daily snapshots of the serial-numbered parts plugged into network devices ({day -> {device -> set of serials}}), find the broken parts that need to be returned to the vendor; a part moved to another device by a technician is not broken, and a device missing from a day's snapshot only means no data was collected. Follow-ups: what the service reports if it only wakes up on a random day, counting a part as broken only after it has been gone for K days, and what strategy you would use as the service owner.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/meta-backend-engineer-interview-experience-finding-broken-parts-from-daily-device-snapshots",
+      "source_title": "Meta Backend Engineer Interview Experience: Finding Broken Parts From Daily Device Snapshots | PracHub",
+      "date_added": "Dec 20"
     }
   ]
 }
