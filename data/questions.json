@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -202,6 +202,32 @@
       "source_url": "https://prachub.com/interview-experiences/meta-backend-engineer-interview-experience-finding-broken-parts-from-daily-device-snapshots",
       "source_title": "Meta Backend Engineer Interview Experience: Finding Broken Parts From Daily Device Snapshots | PracHub",
       "date_added": "Dec 20"
+    },
+    {
+      "id": "swe-16",
+      "role": "swe",
+      "company": "Rubrik",
+      "track": "Software Engineer",
+      "round": "DSA",
+      "question": "Threat-score log: given a log of words and a dictionary of sensitive words, each with a threat score, score a normal word by an exact dictionary match (0 if there is none). A word that starts with # is a hash word, where # matches any number of characters including zero, and it takes the highest score among the sensitive words it matches. Return the maximum possible threat score, the sum of the scores of all words in the log. Example: log = [\"password\", \"crossword\", \"#word\", \"#rd\", \"#ard\", \"sword\"] with scores password 10, crossword 3, sword 1, lard 4 gives 38. A reverse trie that stores the maximum score through each node is the suggested approach.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/rubrik-software-engineer-interview-experience-a-reverse-trie-for-threat-scores-then-one-reader-and-multiple-writers",
+      "source_title": "Rubrik Software Engineer Interview Experience: A Reverse Trie for Threat Scores, Then One Reader and Multiple Writers | PracHub",
+      "date_added": "Dec 21"
+    },
+    {
+      "id": "swe-17",
+      "role": "swe",
+      "company": "Stripe",
+      "track": "Software Engineer",
+      "round": "Coding",
+      "question": "Print a monthly calendar without date libraries: given a year, month, and day, return the day of the week, knowing that January 1, 1900 was a Monday, without using built-in date or time libraries. Follow-ups: handle leap years (divisible by 4 and not by 100, or divisible by 400), then print the calendar for a given year and month. Center \"MonthName Year\" in a 27-character field, print the header Sun Mon Tue Wed Thu Fri Sat, and print each week on its own line with each date right-aligned in a three-character cell and cells separated by one space, showing only dates in that month, with weeks starting on Sunday.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/stripe-coding-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/stripe-software-engineer-interview-experience-printing-a-monthly-calendar-without-date-libraries",
+      "source_title": "Stripe Software Engineer Interview Experience: Printing a Monthly Calendar Without Date Libraries | PracHub",
+      "date_added": "Dec 21"
     }
   ]
 }
