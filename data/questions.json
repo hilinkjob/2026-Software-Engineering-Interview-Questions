@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -228,6 +228,45 @@
       "source_url": "https://prachub.com/interview-experiences/stripe-software-engineer-interview-experience-printing-a-monthly-calendar-without-date-libraries",
       "source_title": "Stripe Software Engineer Interview Experience: Printing a Monthly Calendar Without Date Libraries | PracHub",
       "date_added": "Dec 21"
+    },
+    {
+      "id": "swe-18",
+      "role": "swe",
+      "company": "Meta",
+      "track": "Senior Software Engineer (E6)",
+      "round": "System Design",
+      "question": "Design search for newly published status updates: design a system that lets users search status updates after they are posted, covering requirements, APIs, and data models. The same onsite loop also included a system design round on DoorDash and AI coding rounds on Word Container and friend recommendations.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/meta-senior-software-engineer-interview-experience-an-e6-rejection-the-morning-after-five-interviews",
+      "source_title": "Meta Senior Software Engineer Interview Experience: An E6 Rejection the Morning After Five Interviews | PracHub",
+      "date_added": "Dec 22"
+    },
+    {
+      "id": "swe-19",
+      "role": "swe",
+      "company": "Anthropic",
+      "track": "Software Engineer",
+      "round": "Phone Screen",
+      "question": "Biased coin: given an unfair coin, simulate a fair coin. Flip twice each round; heads then tails counts as heads, tails then heads counts as tails, and if both flips are the same, redo the round. Follow-up: you are given existing code that uses that fair coin to return a number from 1 to n with equal probability; find the bug in it and fix it.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/anthropic-software-engineer-interview/",
+      "related_guide_match": "company+role",
+      "source_url": "https://prachub.com/interview-experiences/anthropic-software-engineer-interview-experience-biased-coin-phone-screen-and-a-bug-hunt",
+      "source_title": "Anthropic Software Engineer Interview Experience: Biased Coin Phone Screen and a Bug Hunt | PracHub",
+      "date_added": "Dec 22"
+    },
+    {
+      "id": "swe-20",
+      "role": "swe",
+      "company": "Verkada",
+      "track": "Software Engineer",
+      "round": "System Design",
+      "question": "Design an ad server: campaign managers create a campaign with an ad creative and an impression budget. Ad clients request an ad, and the server returns an ad from any active campaign, or an empty response if none is active. An impression is counted only when the client confirms the ad was displayed for at least 10 seconds, and each counted impression uses one unit of the campaign's budget. Counted impressions must never exceed the budget, and a campaign whose budget is used up is no longer served. Scale: up to 1 million active campaigns and 100k ad requests per second at peak; expect to handle the atomic conditional update that enforces the budget.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/verkada-software-engineer-interview-experience-ad-server-system-design-onsite-stuck-on-atomic-conditional-updates",
+      "source_title": "Verkada Software Engineer Interview Experience: Ad Server System Design Onsite, Stuck on Atomic Conditional Updates | PracHub",
+      "date_added": "Dec 22"
     }
   ]
 }
