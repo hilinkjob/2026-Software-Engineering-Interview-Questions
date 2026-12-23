@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -267,6 +267,19 @@
       "source_url": "https://prachub.com/interview-experiences/verkada-software-engineer-interview-experience-ad-server-system-design-onsite-stuck-on-atomic-conditional-updates",
       "source_title": "Verkada Software Engineer Interview Experience: Ad Server System Design Onsite, Stuck on Atomic Conditional Updates | PracHub",
       "date_added": "Dec 22"
+    },
+    {
+      "id": "swe-21",
+      "role": "swe",
+      "company": "ByteDance",
+      "track": "Senior Software Engineer (PICO, San Jose)",
+      "round": "Technical Screen",
+      "question": "Two technical screen whiteboard problems: (1) given 3D coordinates (x, y, z) of a line segment AB and an off-line point P, find the perpendicular distance from P to AB; (2) in C++, given a binary tree with weighted edges, implement a function to find the distance between any two nodes.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/tiktok-interview-process/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/bytedance-senior-software-engineer-interview-experience-hr-said-no-coding-then-i-spent-about-25-minutes-writing-cplusplus-for-pico",
+      "source_title": "ByteDance Senior Software Engineer Interview Experience: HR Said No Coding, Then I Spent About 25 Minutes Writing C++ for PICO | PracHub",
+      "date_added": "Dec 23"
     }
   ]
 }
