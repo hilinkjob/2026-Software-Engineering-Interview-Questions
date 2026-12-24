@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -280,6 +280,32 @@
       "source_url": "https://prachub.com/interview-experiences/bytedance-senior-software-engineer-interview-experience-hr-said-no-coding-then-i-spent-about-25-minutes-writing-cplusplus-for-pico",
       "source_title": "ByteDance Senior Software Engineer Interview Experience: HR Said No Coding, Then I Spent About 25 Minutes Writing C++ for PICO | PracHub",
       "date_added": "Dec 23"
+    },
+    {
+      "id": "swe-22",
+      "role": "swe",
+      "company": "Rippling",
+      "track": "Senior Software Engineer",
+      "round": "AI-Assisted Coding & System Design",
+      "question": "AI-assisted full-stack coding: implement future-dated changes in an employee management system across frontend and backend, designing the data model and edge cases first; follow-ups cover back-dated changes, concurrency, idempotency, and scaling. Onsite also included designing an aggregated newsfeed system like Google News.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/rippling-hackerrank-online-assessment-questions/",
+      "related_guide_match": "company (OA guide)",
+      "source_url": "https://prachub.com/interview-experiences/rippling-senior-software-engineer-interview-experience-ai-assisted-coding-news-feed-design-then-a-rejection",
+      "source_title": "Rippling Senior Software Engineer Interview Experience: AI-Assisted Coding, News Feed Design, Then a Rejection | PracHub",
+      "date_added": "Dec 24"
+    },
+    {
+      "id": "swe-23",
+      "role": "swe",
+      "company": "Intuit",
+      "track": "Staff+ Software Engineer",
+      "round": "Technical Screen / System Design",
+      "question": "Design a smart door lock backend for short-term rental properties: schedule temporary access by property and time window for guests, cleaners, and maintenance staff who may hold different roles across multiple properties and management companies, handling offline locks, access logs, and same-day turnover flows, then live-code one business flow.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/intuit-hackerrank-oa/",
+      "related_guide_match": "company (OA guide)",
+      "source_url": "https://prachub.com/interview-experiences/intuit-staffplus-software-engineer-interview-experience-smart-lock-backend-design-then-live-coding",
+      "source_title": "Intuit Staff+ Software Engineer Interview Experience: Smart Lock Backend Design, Then Live Coding | PracHub",
+      "date_added": "Dec 24"
     }
   ]
 }
