@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -306,6 +306,19 @@
       "source_url": "https://prachub.com/interview-experiences/intuit-staffplus-software-engineer-interview-experience-smart-lock-backend-design-then-live-coding",
       "source_title": "Intuit Staff+ Software Engineer Interview Experience: Smart Lock Backend Design, Then Live Coding | PracHub",
       "date_added": "Dec 24"
+    },
+    {
+      "id": "swe-24",
+      "role": "swe",
+      "company": "DoorDash",
+      "track": "Software Engineer",
+      "round": "Onsite (System Design / AI Coding / Debugging)",
+      "question": "Open-book virtual onsite loop: (1) design a food reviews and weekly rewards program for a food delivery app; (2) build a production-ready refund workflow for food delivery orders in an AI-assisted coding round; and (3) debug a 'Random Pick Dasher' service, covering dependency failures and production readiness.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/doordash-hackerrank-questions/",
+      "related_guide_match": "company (OA guide)",
+      "source_url": "https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-open-book-rounds-with-ai-coding-and-debugging-then-team-match",
+      "source_title": "DoorDash Software Engineer Interview Experience: Open-Book Rounds with AI Coding and Debugging, Then Team Match | PracHub",
+      "date_added": "Dec 25"
     }
   ]
 }
