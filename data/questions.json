@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -319,6 +319,19 @@
       "source_url": "https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-open-book-rounds-with-ai-coding-and-debugging-then-team-match",
       "source_title": "DoorDash Software Engineer Interview Experience: Open-Book Rounds with AI Coding and Debugging, Then Team Match | PracHub",
       "date_added": "Dec 25"
+    },
+    {
+      "id": "swe-25",
+      "role": "swe",
+      "company": "Vanta",
+      "track": "Senior Software Engineer",
+      "round": "Virtual Onsite (System Design / Coding / AI Coding)",
+      "question": "Five-round virtual onsite: (1) design a metrics pipeline for DAU/MAU, top viewed pages by URL, and subscription funnel conversion rate (fixed vs. tumbling windows, streaming, bitset, reconciliation); (2) implement a global line-level deduplication tool like uniq preserving order, both in-memory and out-of-core; and (3) AI-assisted coding extending a ~1,200-line document CRUD service with read/edit permissions and a tree-based sharing model where revoking a user revokes their entire subtree.",
+      "related_guide": "https://www.linkjob.ai/hub/how-to-use-ai-interview-co-pilot-in-system-design/",
+      "related_guide_match": "topic (system design guide)",
+      "source_url": "https://prachub.com/interview-experiences/vanta-senior-software-engineer-interview-experience-five-virtual-onsite-rounds-over-two-days-including-ai-coding",
+      "source_title": "Vanta Senior Software Engineer Interview Experience: Five Virtual Onsite Rounds Over Two Days, Including AI Coding | PracHub",
+      "date_added": "Dec 26"
     }
   ]
 }
