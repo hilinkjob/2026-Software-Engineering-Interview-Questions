@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -332,6 +332,19 @@
       "source_url": "https://prachub.com/interview-experiences/vanta-senior-software-engineer-interview-experience-five-virtual-onsite-rounds-over-two-days-including-ai-coding",
       "source_title": "Vanta Senior Software Engineer Interview Experience: Five Virtual Onsite Rounds Over Two Days, Including AI Coding | PracHub",
       "date_added": "Dec 26"
+    },
+    {
+      "id": "swe-26",
+      "role": "swe",
+      "company": "Google",
+      "track": "Software Engineer (L4)",
+      "round": "Onsite (Coding x2)",
+      "question": "Two 45-minute L4 onsite coding rounds: (1) given a shift schedule of [name, start, end] entries, return the merged schedule as time intervals listing everyone on shift during each interval (e.g., Mary 10-40 and John 30-50 -> Mary 10-30, Mary+John 30-40, John 40-50; clarify whether to include gaps); and (2) LeetCode 1101 (earliest moment everyone becomes friends) with follow-ups adding an unfriend operation and limiting the distance between any two people to at most k.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-l4-interview-experience/",
+      "related_guide_match": "company+level (Google L4 guide)",
+      "source_url": "https://prachub.com/interview-experiences/google-software-engineer-interview-experience-merging-shifts-and-handling-an-unfriend-follow-up-in-the-l4-onsite",
+      "source_title": "Google Software Engineer Interview Experience: Merging Shifts and Handling an Unfriend Follow-Up in the L4 Onsite | PracHub",
+      "date_added": "Dec 27"
     }
   ]
 }
