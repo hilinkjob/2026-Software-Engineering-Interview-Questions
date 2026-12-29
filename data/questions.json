@@ -371,6 +371,19 @@
       "source_url": "https://prachub.com/interview-experiences/uber-software-engineer-interview-experience-matching-uber-eats-doordash-and-grubhub-listings-for-the-same-restaurant",
       "source_title": "Uber Software Engineer Interview Experience: Matching Uber Eats, DoorDash and Grubhub Listings for the Same Restaurant | PracHub",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "swe-29",
+      "role": "swe",
+      "company": "OpenAI",
+      "track": "Software Engineer",
+      "round": "Technical Screen (Coding + System Design)",
+      "question": "Phone screen with two questions: (1) coding: compare poker hands - given a number of hands, rank them by hand type first and, when the types tie, compare by card rank, handling the many edge cases; (2) system design: the Power Grid design problem.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/openai-coding-interview/",
+      "related_guide_match": "company (coding guide)",
+      "source_url": "https://prachub.com/interview-experiences/openai-software-engineer-interview-experience-poker-hand-coding-and-a-power-grid-design-question-in-one-screen",
+      "source_title": "OpenAI Software Engineer Interview Experience: Poker Hand Coding and a Power Grid Design Question in One Screen | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
