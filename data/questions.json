@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -358,6 +358,19 @@
       "source_url": "https://prachub.com/interview-experiences/amazon-software-engineer-interview-experience-swe-ii-phone-screen-three-coding-rounds-and-a-homepage-popularity-ranking",
       "source_title": "Amazon Software Engineer Interview Experience: SWE II Phone Screen, Three Coding Rounds and a Homepage Popularity Ranking | PracHub",
       "date_added": "Dec 28"
+    },
+    {
+      "id": "swe-28",
+      "role": "swe",
+      "company": "Uber",
+      "track": "Software Engineer",
+      "round": "Technical Screen (Coding)",
+      "question": "60-minute coding screen: Uber Eats collects restaurant listings from Uber Eats, DoorDash and Grubhub, and the same physical restaurant can appear once per app or even twice on the same app with slightly different names and coordinates. Given helpers for name similarity (word-level Jaccard score, 0-100) and haversine distance in meters, implement group_stores(stores, name_threshold, max_distance_m) that groups the listings so each group is one real-world restaurant (two listings match when their names are similar enough and they are within the distance threshold). Follow-up: how would you optimize it for a very large number of restaurants?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/uber-coding-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/uber-software-engineer-interview-experience-matching-uber-eats-doordash-and-grubhub-listings-for-the-same-restaurant",
+      "source_title": "Uber Software Engineer Interview Experience: Matching Uber Eats, DoorDash and Grubhub Listings for the Same Restaurant | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
