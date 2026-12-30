@@ -410,6 +410,19 @@
       "source_url": "https://prachub.com/interview-experiences/plaid-software-engineer-interview-experience-my-hiring-manager-chat-ended-early-and-i-still-moved-on",
       "source_title": "Plaid Software Engineer Interview Experience: My Hiring Manager Chat Ended Early and I Still Moved On | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "swe-32",
+      "role": "swe",
+      "company": "Ripple",
+      "track": "Senior Staff Software Engineer",
+      "round": "Hiring Manager + OOD Coding",
+      "question": "Two-round process: (1) 30-minute hiring manager call: walk through the architecture of your most important project and its hardest part; give a high-level architecture for a system that handles financial crime; how do you handle a service that depends on multiple external services when some of them are unreliable; how do you handle cross-org priority misalignment, align multiple teams that disagree with your architecture, and define a multi-year architecture vision; (2) 1-hour OOD coding with the interviewer acting as a product manager: design a runnable program that calculates a risk score for a financial transaction from rules based on country, transaction_type, and amount, where the rules are subject to change and every score must stay between 0 and 100 - clarify requirements and focus on communication and tradeoffs.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-software-engineers/",
+      "related_guide_match": "role (SWE guide)",
+      "source_url": "https://prachub.com/interview-experiences/ripple-senior-staff-software-engineer-interview-experience-a-30-minute-hm-call-and-a-risk-score-ood-coding-round",
+      "source_title": "Ripple Senior Staff Software Engineer Interview Experience: A 30-Minute HM Call and a Risk Score OOD Coding Round | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
