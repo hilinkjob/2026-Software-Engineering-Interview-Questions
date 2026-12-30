@@ -384,6 +384,19 @@
       "source_url": "https://prachub.com/interview-experiences/openai-software-engineer-interview-experience-poker-hand-coding-and-a-power-grid-design-question-in-one-screen",
       "source_title": "OpenAI Software Engineer Interview Experience: Poker Hand Coding and a Power Grid Design Question in One Screen | PracHub",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "swe-30",
+      "role": "swe",
+      "company": "DoorDash",
+      "track": "Software Engineer",
+      "round": "Onsite (AI Builder Round)",
+      "question": "AI builder onsite round: working with an AI coding agent, build a near-production-quality service that runs a customer support workflow. Don't keep the scope too small - besides the workflow engine itself, also build its dependencies, such as an order service and a way to simulate real-world order creation. Explain your agent setup clearly (for example, whether you use plan mode), and by the end have all services running locally and calling each other, then push into the stretch requirements.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/doordash-hackerrank-questions/",
+      "related_guide_match": "company (DoorDash interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-running-a-support-workflow-and-its-dependencies-locally-in-the-ai-builder-round",
+      "source_title": "DoorDash Software Engineer Interview Experience: Running a Support Workflow and Its Dependencies Locally in the AI Builder Round | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
