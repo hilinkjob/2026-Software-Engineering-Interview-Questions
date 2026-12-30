@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -397,6 +397,19 @@
       "source_url": "https://prachub.com/interview-experiences/doordash-software-engineer-interview-experience-running-a-support-workflow-and-its-dependencies-locally-in-the-ai-builder-round",
       "source_title": "DoorDash Software Engineer Interview Experience: Running a Support Workflow and Its Dependencies Locally in the AI Builder Round | PracHub",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "swe-31",
+      "role": "swe",
+      "company": "Plaid",
+      "track": "Software Engineer",
+      "round": "Virtual Onsite",
+      "question": "Virtual onsite: (1) system design: design ChatGPT, including conversation history and streaming replies; (2) AI coding: given a batch of credit card transactions as JSON, build the backend endpoint for a reporting dashboard feature (no UI) - Part 1: process the transaction JSON, wrap the data in an appropriate class and load it into the system; Part 2: add reporting features such as summaries and aggregations by category; (3) project / behavioral round; (4) hiring manager chat.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/plaid-codesignal/",
+      "related_guide_match": "company (CodeSignal guide)",
+      "source_url": "https://prachub.com/interview-experiences/plaid-software-engineer-interview-experience-my-hiring-manager-chat-ended-early-and-i-still-moved-on",
+      "source_title": "Plaid Software Engineer Interview Experience: My Hiring Manager Chat Ended Early and I Still Moved On | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
