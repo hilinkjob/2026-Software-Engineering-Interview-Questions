@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -436,6 +436,19 @@
       "source_url": "https://prachub.com/interview-experiences/nuro-new-grad-software-engineer-interview-experience-a-task-scheduler-and-a-weighted-random-draw",
       "source_title": "Nuro New Grad Software Engineer Interview Experience: A Task Scheduler and a Weighted Random Draw | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "swe-34",
+      "role": "swe",
+      "company": "LinkedIn",
+      "track": "Staff Software Engineer",
+      "round": "Phone Screen + Five-Round Onsite",
+      "question": "Phone screen: behavioral questions (what would you do if you disagreed with product on the scope of the first version? how do you keep from becoming a bottleneck for others? an example of fixing a performance issue without adding machines), then coding Insert Delete GetRandom O(1), with a follow-up on handling sharding and consistency in production. Onsite: (1) coding: Max Stack, follow-up on thread safety and lock-granularity tradeoffs; (2) AI coding: inside a large codebase, write a four-part merge orchestrator that combines two data sources into one database for downstream use, judged on how you use AI to read, write and review code; (3) applied AI: building and maintaining LLM systems in production; (4) system design: an IP denylist that decides whether to allow or reject a request, given a black-box isMalicious API that takes about 30 seconds to return (async processing, queues, caching and eviction); (5) hiring manager: your hardest project, managing cross-team dependencies, and measuring impact.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company (LinkedIn SWE interview questions guide)",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-staff-software-engineer-interview-experience-a-merge-orchestrator-and-a-30-second-ip-check-in-a-five-round-onsite",
+      "source_title": "LinkedIn Staff Software Engineer Interview Experience: A Merge Orchestrator and a 30-Second IP Check in a Five-Round Onsite | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
