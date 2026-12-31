@@ -423,6 +423,19 @@
       "source_url": "https://prachub.com/interview-experiences/ripple-senior-staff-software-engineer-interview-experience-a-30-minute-hm-call-and-a-risk-score-ood-coding-round",
       "source_title": "Ripple Senior Staff Software Engineer Interview Experience: A 30-Minute HM Call and a Risk Score OOD Coding Round | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "swe-33",
+      "role": "swe",
+      "company": "Nuro",
+      "track": "New Grad Software Engineer",
+      "round": "Technical Screen (Coding System + Coding Algorithm)",
+      "question": "Two back-to-back one-hour rounds: (1) coding system interview: implement a task scheduler with schedule and deschedule operations; (2) coding algorithm: a variation of LeetCode 528 - weighted random selection supporting add, remove, and generate; follow-up: what if the weights can be updated?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-software-engineers/",
+      "related_guide_match": "role (SWE guide)",
+      "source_url": "https://prachub.com/interview-experiences/nuro-new-grad-software-engineer-interview-experience-a-task-scheduler-and-a-weighted-random-draw",
+      "source_title": "Nuro New Grad Software Engineer Interview Experience: A Task Scheduler and a Weighted Random Draw | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
