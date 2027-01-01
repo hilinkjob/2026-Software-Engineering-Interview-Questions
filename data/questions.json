@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -462,6 +462,19 @@
       "source_url": "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-two-back-to-back-virtual-onsites-for-a-summer-2027-full-stack-role",
       "source_title": "Microsoft Software Engineer Interview Experience: Two Back-to-Back Virtual Onsites for a Summer 2027 Full-Stack Role | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "swe-36",
+      "role": "swe",
+      "company": "OpenAI",
+      "track": "Software Engineer",
+      "round": "Coding + System Design Phone Screens, Two-Day Onsite",
+      "question": "Phone screen coding: a five-part plant infection grid simulation (neighbors in all eight directions): (1) how many days until the grid stabilizes; (2) add immune plants that act as walls; (3) plants recover D days after infection; (4) having K infected neighbors starts a countdown to death; (5) burn one row or column to minimize deaths. System design screen: payments with merchant holds passed upstream to the payment network and charges later sent in scheduled batches; what happens on a timeout, how do you know whether the charge went through, and where do you deduplicate? Onsite: follow graph with follow/unfollow, snapshots, who-followed-whom at a given snapshot, then ranked follow recommendations (with thorough unit tests); design a multiplayer typing race with error handling; project deep dive; behavioral: why OpenAI, AI safety, and disagreements with a PM.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/openai-software-engineer-interview/",
+      "related_guide_match": "company (OpenAI software engineer interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/openai-software-engineer-interview-experience-a-five-part-plant-infection-problem-and-a-two-day-onsite",
+      "source_title": "OpenAI Software Engineer Interview Experience: A Five-Part Plant Infection Problem and a Two-Day Onsite | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
