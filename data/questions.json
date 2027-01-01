@@ -449,6 +449,19 @@
       "source_url": "https://prachub.com/interview-experiences/linkedin-staff-software-engineer-interview-experience-a-merge-orchestrator-and-a-30-second-ip-check-in-a-five-round-onsite",
       "source_title": "LinkedIn Staff Software Engineer Interview Experience: A Merge Orchestrator and a 30-Second IP Check in a Five-Round Onsite | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "swe-35",
+      "role": "swe",
+      "company": "Microsoft",
+      "track": "Software Engineer Intern (Summer 2027, Full-Stack)",
+      "round": "Two Back-to-Back Virtual Onsites",
+      "question": "VO1: deep resume dive (your impact and your role on the project) and how you use GenAI; coding: process a string and remove duplicates. VO2: behavioral questions on conflict and failure; coding: on a 3x3 board (a bit like Gomoku), determine whether there are three connected pieces, where adjacency counts in all eight directions (up, down, left, right and the diagonals).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/microsoft-internship-interview/",
+      "related_guide_match": "company (Microsoft internship interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-two-back-to-back-virtual-onsites-for-a-summer-2027-full-stack-role",
+      "source_title": "Microsoft Software Engineer Interview Experience: Two Back-to-Back Virtual Onsites for a Summer 2027 Full-Stack Role | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
