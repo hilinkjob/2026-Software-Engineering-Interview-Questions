@@ -1,6 +1,6 @@
 {
   "repo": "Daily Software Engineering Interview Questions by Linkjob.ai",
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -488,6 +488,19 @@
       "source_url": "https://prachub.com/interview-experiences/google-software-engineer-interview-experience-counting-tilted-squares-and-a-rhombus-follow-up-in-my-l3-screen",
       "source_title": "Google Software Engineer Interview Experience: Counting Tilted Squares and a Rhombus Follow-Up in My L3 Screen | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "swe-38",
+      "role": "swe",
+      "company": "Meta",
+      "track": "Backend Engineer (E5 Infra)",
+      "round": "Phone Screen + Virtual Onsite (Coding, AI-Enabled Coding, Infra System Design, Behavioral)",
+      "question": "Phone screen (45 min, CoderPad, no running code): given task logs (start_time, end_time, memory_mb), find peak memory usage and return every time interval where usage hits that peak (sweep line; handle a task ending the same second another starts and merging adjacent peak intervals); then a Shortest Path in Binary Matrix variant that must reconstruct the path itself. Onsite coding (no running code): (1) wildcard config matcher: rules (env, region, service) -> config_version where each field is a value or *, exact matches outrank *, ties broken by field priority left to right; (2) rate limiter with a dynamic penalty: at most N requests per sliding window of length T, a user who hits the limit is blocked for a K-second cooldown, blocked requests don't count toward later windows, return all blocked events. 60-min AI-enabled coding in a multi-file repo with built-in AI: fix a bug in a task scheduler, add dependencies and retries, then optimize under concurrency and performance constraints. Infra system design (45 min): design real-time ad-click aggregation with low-latency live counts and billing-accurate data, covering hot-key splitting for a viral ad, watermarks and late data, exactly-once processing without double billing, and reconciling real-time with offline batch.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/meta-ai-coding-interview/",
+      "related_guide_match": "company (Meta AI coding interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/meta-senior-backend-engineer-interview-experience-an-ai-refactor-cost-me-nearly-20-minutes-in-my-e5-infra-loop",
+      "source_title": "Meta Senior Backend Engineer Interview Experience: An AI Refactor Cost Me Nearly 20 Minutes in My E5 Infra Loop | PracHub",
+      "date_added": "Jan 2"
     }
   ]
 }
