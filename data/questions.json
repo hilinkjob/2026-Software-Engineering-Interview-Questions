@@ -475,6 +475,19 @@
       "source_url": "https://prachub.com/interview-experiences/openai-software-engineer-interview-experience-a-five-part-plant-infection-problem-and-a-two-day-onsite",
       "source_title": "OpenAI Software Engineer Interview Experience: A Five-Part Plant Infection Problem and a Two-Day Onsite | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "swe-37",
+      "role": "swe",
+      "company": "Google",
+      "track": "Software Engineer (L3)",
+      "round": "Technical Phone Screen",
+      "question": "About 45-minute L3 phone screen. Warm-up AI questions: when do you use AI to write code, when do you skip it, and how do you check the code it writes? Coding: given N points, count how many squares can be formed, including tilted ones (e.g. move from O(N^4) brute force to O(N^2) by treating each pair of points as a possible diagonal, computing the other two corners, and checking them in a point set without double-counting). Follow-ups: what changes if the input has duplicate points, and how would you count rhombuses instead of squares?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-software-engineer-interview/",
+      "related_guide_match": "company (Google software engineer interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/google-software-engineer-interview-experience-counting-tilted-squares-and-a-rhombus-follow-up-in-my-l3-screen",
+      "source_title": "Google Software Engineer Interview Experience: Counting Tilted Squares and a Rhombus Follow-Up in My L3 Screen | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
